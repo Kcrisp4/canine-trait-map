@@ -266,8 +266,9 @@ with tab2:
     st.info(
         f"**Scientific rigor disclaimer — {EDIT_DISCLAIMER}** "
         "Each module forces its target SNPs to homozygous donor dosage (2) and re-scores "
-        "the dog against the original population mean and standard deviation. No ancient "
-        "genome is aligned, assembled or resurrected here.",
+        "the dog against the original population mean and standard deviation. All cohort "
+        "genotypes and effect sizes in this prototype are synthetically generated on the "
+        "Darwin's Ark GCTA/PLINK schema.",
         icon="⚠️",
     )
 
