@@ -1,0 +1,13 @@
+# Pins the app to Streamlit's dark theme so the transparent Plotly figures in
+# src/plots.py always sit on the dark ground their light text (#E6EDF3) is
+# designed against. Without this, a viewer whose Streamlit is set to light mode
+# would see light text on a white canvas. Applies locally and on HF Spaces.
+[theme]
+base = "dark"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#161B22"
+textColor = "#E6EDF3"
+primaryColor = "#58A6FF"
+
+[browser]
+gatherUsageStats = false

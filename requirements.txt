@@ -1,0 +1,11 @@
+# CanineTraitMap — dependencies for Streamlit / Hugging Face Spaces (Streamlit SDK).
+#
+# Bounded ranges rather than exact pins on purpose: the major version is locked
+# (so no breaking API change can land) while pip still resolves a prebuilt wheel
+# for whichever interpreter runs it. Exact micro-pins break on Python 3.14, which
+# has no wheels for the 2024-era pandas/numpy builds and falls back to a source
+# compile.
+streamlit>=1.49,<2
+pandas>=2.2,<3
+numpy>=2.1,<3
+plotly>=5.24,<7
