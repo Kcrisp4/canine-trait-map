@@ -21,6 +21,8 @@ and simulates multiplex edits to showcase which direction each allele dosage cha
 ## Data note
 This prototype is modeled on generated data of 50 individual dogs and 40 SNPs using real canine loci in the standard format of Darwin's Ark GCTA/PLINK.
 
+<img width="1297" height="796" alt="image" src="https://github.com/user-attachments/assets/2b754e6a-3b90-412c-abc5-4051d73c37fb" />
+
 ## Run locally
 ```bash
 git clone [https://github.com/Kcrisp4/canine-trait-map.git](https://github.com/Kcrisp4/canine-trait-map.git)
